@@ -46,8 +46,8 @@ function E(e,s=.065,k=0){if(!y)try{l??=new AudioContext,l.resume();let i=l.curre
 function R(e){f=2,O=e,M=performance.now()+260,syncBGM(),E(130,.19)}
 function w(){return Math.random()<.5?0:1}
 function _(){return 4+(5*Math.random()|0)}
-function rk(v){return v>=300?"SSS"+(v>=400?"★"+((v-300)/100|0):""):v>=200?"SS":v>=130?"S":v>=80?"A":v>=45?"B":v>=20?"C":"D"}
-function nt(v){for(let[p,q]of[[20,"C"],[45,"B"],[80,"A"],[130,"S"],[200,"SS"],[300,"SSS"]])if(v<p)return"NEXT "+q+"  -"+(p-v);let k=(v-300)/100+1|0;return"NEXT SSS★"+k+"  -"+(300+100*k-v)}
+function rk(v){return v>=300?"SSS"+(v>=400?"★"+((v-300)/100|0):""):v>=200?"SS":v>=100?"S":v>=50?"A":v>=25?"B":v>=10?"C":"D"}
+function nt(v){for(let[p,q]of[[10,"C"],[25,"B"],[50,"A"],[100,"S"],[200,"SS"],[300,"SSS"]])if(v<p)return"NEXT "+q+"  -"+(p-v);let k=(v-300)/100+1|0;return"NEXT SSS★"+k+"  -"+(300+100*k-v)}
 function b(e){
   let l=performance.now();
   if(3==f)return f=1,T=l-S,void syncBGM();
